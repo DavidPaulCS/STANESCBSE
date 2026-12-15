@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Class XI Computer Science: Python worksheet with answer key</title><style>
+:root{--ink:#1d2433;--mute:#5b6475;--line:#d5dae3;--soft:#f4f6f9;--acc:#1f4e79}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+main{max-width:820px;margin:0 auto;padding:28px 20px 80px}
+h1{font-size:28px;line-height:1.25;margin:0 0 18px}h2{font-size:21px;color:var(--acc);border-bottom:2px solid var(--acc);padding-bottom:5px;margin:44px 0 14px}
+h3{font-size:18px;color:var(--acc);margin:34px 0 10px}p{margin:8px 0}a{color:var(--acc)}
+.bar{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:2}
+.bar div{max-width:820px;margin:auto;padding:9px 20px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;font-size:14px}
+button{font:inherit;padding:6px 12px;border:1px solid var(--acc);border-radius:5px;background:#fff;color:var(--acc);cursor:pointer}button:hover{background:var(--soft)}
+a:focus-visible,button:focus-visible{outline:3px solid #e0a030;outline-offset:2px}
+.who{display:flex;flex-wrap:wrap;gap:12px 24px;margin-bottom:16px}.who span{flex:1 1 130px;border-bottom:1px solid var(--ink);padding-bottom:3px;font-weight:600}.who span:first-child{flex-grow:3}
+.toc{list-style:none;padding:0;margin:0}.toc li{display:flex;gap:14px;padding:6px 0;border-bottom:1px solid var(--line)}.toc li a:first-child{flex:1}.toc .r{color:var(--mute);white-space:nowrap}
+.q{margin:20px 0 26px}.no{font-weight:700;text-decoration:none}
+pre,code{font-family:Consolas,"SF Mono",Menlo,"Courier New",monospace}code{background:var(--soft);padding:1px 4px;border-radius:3px;font-size:.92em;overflow-wrap:anywhere}
+pre{margin:8px 0;padding:11px 14px;font-size:14px;line-height:1.5;overflow-x:auto;border:1px solid var(--line);border-radius:5px}
+pre.code{background:var(--soft)}pre.out{white-space:pre-wrap}pre u{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;color:#a3201a;font-weight:700}
+blockquote{margin:8px 0;padding:4px 0 4px 14px;border-left:3px solid var(--line)}.lab{font-size:14px;font-weight:600;color:var(--mute);margin-bottom:0}
+ol{margin:8px 0;padding-left:26px}
+@media print{@page{size:A4;margin:16mm}body{font-size:11.5pt}main{padding:0;max-width:none}.bar,.toc .k{display:none}a{color:inherit;text-decoration:none}
+pre{font-size:10pt;white-space:pre-wrap;break-inside:avoid}h2,h3,.lab{break-after:avoid}.q{margin:12px 0 16px}.q>p{break-after:avoid}#key{break-before:page}body.nokey #key{display:none}}
+</style></head><body>
+<nav class="bar"><div><a href="#contents">Contents</a><a href="#key">Answer key</a><button onclick="pr(true)">Print worksheet only</button><button onclick="pr(false)">Print with answers</button></div></nav>
+<main><h1>Class XI Computer Science (083): Python worksheet</h1>
+<div class="who"><span>Name:</span><span>Class/Section:</span><span>Date:</span></div>
+<p>Answer all 72 questions. Where a question uses text with several lines, store it in a triple-quoted string.</p>
+<h2 id="contents">Contents</h2><ul class="toc"><li><a href="#t1"><span>Type 1: Predict the output</span></a> <span class="r">Q1–6</span> <a class="k" href="#a1">Answers</a></li><li><a href="#t2"><span>Type 2: Find and correct the errors</span></a> <span class="r">Q7–12</span> <a class="k" href="#a2">Answers</a></li><li><a href="#t3"><span>Type 3: Traverse a list, display and count</span></a> <span class="r">Q13–18</span> <a class="k" href="#a3">Answers</a></li><li><a href="#t4"><span>Type 4: Filter records into a new list, then remove them</span></a> <span class="r">Q19–24</span> <a class="k" href="#a4">Answers</a></li><li><a href="#t5"><span>Type 5: Calculate an average (mean)</span></a> <span class="r">Q25–30</span> <a class="k" href="#a5">Answers</a></li><li><a href="#t6"><span>Type 6: Count matching items in a nested tuple</span></a> <span class="r">Q31–36</span> <a class="k" href="#a6">Answers</a></li><li><a href="#t7"><span>Type 7: Input records and update them</span></a> <span class="r">Q37–42</span> <a class="k" href="#a7">Answers</a></li><li><a href="#t8"><span>Type 8: Display lines that match a pattern</span></a> <span class="r">Q43–48</span> <a class="k" href="#a8">Answers</a></li><li><a href="#t9"><span>Type 9: Count a word in a string</span></a> <span class="r">Q49–54</span> <a class="k" href="#a9">Answers</a></li><li><a href="#t10"><span>Type 10: Count characters in a string</span></a> <span class="r">Q55–60</span> <a class="k" href="#a10">Answers</a></li><li><a href="#t11"><span>Type 11: Display words that meet a condition</span></a> <span class="r">Q61–66</span> <a class="k" href="#a11">Answers</a></li><li><a href="#t12"><span>Type 12: Display lines that contain a word</span></a> <span class="r">Q67–72</span> <a class="k" href="#a12">Answers</a></li></ul>
+<section><h2 id="t1">Type 1: Predict the output</h2><p>Write the output of each program.</p><div class="q" id="q1"><p><a class="no" href="#k1" title="Go to the answer">Q1.</a> </p><pre class="code">code = "gLaD5"
+result = []
+i = 0
+while i &lt; len(code):
+    if code[i].isupper():
+        result.append(code[i].lower())
+    elif code[i].isdigit():
+        result.append(int(code[i]) * 2)
+    else:
+        result.append("#")
+    i += 1
+print(result)</pre></div><div class="q" id="q2"><p><a class="no" href="#k2" title="Go to the answer">Q2.</a> </p><pre class="code">text = "Py3Th0n"
+result = []
+i = 0
+while i &lt; len(text):
+    if text[i].islower():
+        result.append(text[i].upper())
+    elif text[i].isdigit():
+        result.append(int(text[i]) + 5)
+    else:
+        result.append("*")
+    i += 1
+print(result)</pre></div><div class="q" id="q3"><p><a class="no" href="#k3" title="Go to the answer">Q3.</a> </p><pre class="code">word = "CoMpuTer19"
+new = ""
+for ch in word:
+    if ch in "aeiouAEIOU":
+        new += "@"
+    elif ch.isupper():
+        new += ch.lower()
+    elif ch.isdigit():
+        new += str(int(ch) + 1)
+    else:
+        new += ch.upper()
+print(new)</pre></div><div class="q" id="q4"><p><a class="no" href="#k4" title="Go to the answer">Q4.</a> </p><pre class="code">nums = [4, 7, 10, 13, 16]
+for i in range(len(nums)):
+    if nums[i] % 2 == 0:
+        nums[i] = nums[i] // 2
+    else:
+        nums[i] = nums[i] * 3
+print(nums)
+print(nums[1:4])
+print(nums[::-2])</pre></div><div class="q" id="q5"><p><a class="no" href="#k5" title="Go to the answer">Q5.</a> </p><pre class="code">data = (3, 8, 5, 8, 2, 8)
+count = {}
+for n in data:
+    if n in count:
+        count[n] += 1
+    else:
+        count[n] = 1
+print(count)
+print(data.index(8), data.count(8))</pre></div><div class="q" id="q6"><p><a class="no" href="#k6" title="Go to the answer">Q6.</a> </p><pre class="code">s = "Exam@2026"
+a = 0
+b = 0
+i = len(s) - 1
+while i &gt;= 0:
+    if s[i].isdigit():
+        a += int(s[i])
+    elif s[i].isalpha():
+        b += 1
+    else:
+        print(s[i], i, sep="#")
+    i -= 1
+print(a, b, sep="-")</pre></div></section><section><h2 id="t2">Type 2: Find and correct the errors</h2><p>Each program has syntax and logical errors. Rewrite it after removing all the errors, and underline every correction.</p><div class="q" id="q7"><p><a class="no" href="#k7" title="Go to the answer">Q7.</a> The program should print the list in reverse.</p><pre class="code">words = ["Class Test", "Term Exams", "Pre-board Exam", "Board Exam"]
+L = len(words)
+for i in range(L, -1, -1)
+Print(words[i], end = " ")</pre></div><div class="q" id="q8"><p><a class="no" href="#k8" title="Go to the answer">Q8.</a> The program should print the sum of the even numbers in the list.</p><pre class="code">nums = [3, 8, 5, 12, 7]
+total == 0
+for n in nums
+    if n % 2 = 0:
+        total = n
+print("Sum of even numbers:" total)</pre></div><div class="q" id="q9"><p><a class="no" href="#k9" title="Go to the answer">Q9.</a> The program should count all the vowels, uppercase and lowercase, in a string.</p><pre class="code">text = input("Enter a string: ")
+count = 0
+For ch in text:
+    if ch in "aeiou"
+        count =+ 1
+Print("Vowels:", count)</pre></div><div class="q" id="q10"><p><a class="no" href="#k10" title="Go to the answer">Q10.</a> The program should print the factorial of a number.</p><pre class="code">n = int(input("Enter a number: ")
+fact = 0
+while n &gt; 0
+    fact = fact * n
+    n = n + 1
+print("Factorial is", Fact)</pre></div><div class="q" id="q11"><p><a class="no" href="#k11" title="Go to the answer">Q11.</a> The program should print the highest marks in the tuple.</p><pre class="code">marks = (67, 89, 45, 92, 78)
+largest = marks[0]
+for i in range(1, len(marks) + 1):
+    if marks[i] &lt; largest
+        largest = marks(i)
+print("Highest marks:', largest)</pre></div><div class="q" id="q12"><p><a class="no" href="#k12" title="Go to the answer">Q12.</a> The program should print the items whose stock is less than 20.</p><pre class="code">stock = {"Pen": 40, "Eraser": 15, "Scale": 25, "Marker": 8}
+for item on stock:
+    if stock[item] &gt; 20
+        print(item, ":" stock(item))</pre></div></section><section><h2 id="t3">Type 3: Traverse a list, display and count</h2><div class="q" id="q13"><p><a class="no" href="#k13" title="Go to the answer">Q13.</a> Consider the list <code>L = [12, 5, 18, 7, 20, 3]</code>. Write a Python program to traverse the list and display only the even numbers. Also display their count.</p></div><div class="q" id="q14"><p><a class="no" href="#k14" title="Go to the answer">Q14.</a> Consider the list <code>L = [15, 22, 9, 40, 33, 8, 27]</code>. Write a Python program to traverse the list and display only the odd numbers. Also display their count.</p></div><div class="q" id="q15"><p><a class="no" href="#k15" title="Go to the answer">Q15.</a> Consider the list <code>N = [10, 23, 35, 42, 50, 61, 75]</code>. Write a Python program to traverse the list and display only the numbers divisible by both 5 and 2. Also display their count.</p></div><div class="q" id="q16"><p><a class="no" href="#k16" title="Go to the answer">Q16.</a> Consider the list <code>T = [4, -7, 0, -12, 9, -3, 15]</code>. Write a Python program to traverse the list and display only the negative numbers. Also display their count.</p></div><div class="q" id="q17"><p><a class="no" href="#k17" title="Go to the answer">Q17.</a> Consider the list <code>Marks = [78, 29, 45, 33, 12, 90, 31]</code>. Write a Python program to traverse the list and display only the marks that are 33 or more. Also display how many students passed and how many failed.</p></div><div class="q" id="q18"><p><a class="no" href="#k18" title="Go to the answer">Q18.</a> Consider the list <code>Names = ["Anita", "Rahul", "Esha", "Vikram", "Irfan", "Om"]</code>. Write a Python program to traverse the list and display only the names that begin with a vowel. Also display their count.</p></div></section><section><h2 id="t4">Type 4: Filter records into a new list, then remove them</h2><div class="q" id="q19"><p><a class="no" href="#k19" title="Go to the answer">Q19.</a> A list containing records of books is given as:</p><pre class="code">B = [("Machine Learning Basics", 550), ("World Geography", 450),
+     ("Wonder World", 140), ("AI Revolution", 750)]</pre><p>Write a Python program to:</p><ol><li>Create a new list <code>Books</code> containing only those books whose price is more than 250.</li><li>Display the items of <code>Books</code> one by one from the end, removing each item after displaying it. After all items are displayed, print "List Empty".</li></ol><p>Expected output:</p><pre class="out">('AI Revolution', 750)
+('World Geography', 450)
+('Machine Learning Basics', 550)
+List Empty</pre></div><div class="q" id="q20"><p><a class="no" href="#k20" title="Go to the answer">Q20.</a> A list containing records of students is given as:</p><pre class="code">S = [("Aarav", 82), ("Diya", 68), ("Kabir", 91), ("Meera", 75)]</pre><p>Write a Python program to:</p><ol><li>Create a new list <code>Toppers</code> containing only those students whose marks are 75 or more.</li><li>Display the items of <code>Toppers</code> one by one from the end, removing each item after displaying it. After all items are displayed, print "No More Records".</li></ol><p>Expected output:</p><pre class="out">('Meera', 75)
+('Kabir', 91)
+('Aarav', 82)
+No More Records</pre></div><div class="q" id="q21"><p><a class="no" href="#k21" title="Go to the answer">Q21.</a> A list containing records of shop items is given as:</p><pre class="code">P = [("Notebook", 60), ("School Bag", 950), ("Geometry Box", 120),
+     ("Pen", 20), ("Eraser", 5)]</pre><p>Write a Python program to:</p><ol><li>Create a new list <code>Budget</code> containing only those items whose price is less than 100.</li><li>Display the items of <code>Budget</code> one by one from the end, removing each item after displaying it. After all items are displayed, print "List Empty".</li></ol><p>Expected output:</p><pre class="out">('Eraser', 5)
+('Pen', 20)
+('Notebook', 60)
+List Empty</pre></div><div class="q" id="q22"><p><a class="no" href="#k22" title="Go to the answer">Q22.</a> A list containing city temperatures in °C is given as:</p><pre class="code">C = [("Chennai", 38), ("Shimla", 18), ("Nagpur", 42),
+     ("Kochi", 31), ("Jaipur", 40)]</pre><p>Write a Python program to:</p><ol><li>Create a new list <code>Hot</code> containing only the <strong>names</strong> of the cities where the temperature is above 35.</li><li>Display the names in <code>Hot</code> one by one from the end, removing each name after displaying it. After all names are displayed, print "No Cities Left".</li></ol><p>Expected output:</p><pre class="out">Jaipur
+Nagpur
+Chennai
+No Cities Left</pre></div><div class="q" id="q23"><p><a class="no" href="#k23" title="Go to the answer">Q23.</a> A list containing records of employees is given as:</p><pre class="code">E = [["Ravi", "Sales"], ["Sneha", "Accounts"], ["Imran", "Sales"],
+     ["Latha", "Design"], ["George", "Sales"]]</pre><p>Write a Python program to:</p><ol><li>Create a new list <code>Team</code> containing only the records of employees in the "Sales" department.</li><li>Display the items of <code>Team</code> one by one from the <strong>beginning</strong>, removing each item after displaying it. After all items are displayed, print "Team List Empty".</li></ol><p>Expected output:</p><pre class="out">['Ravi', 'Sales']
+['Imran', 'Sales']
+['George', 'Sales']
+Team List Empty</pre></div><div class="q" id="q24"><p><a class="no" href="#k24" title="Go to the answer">Q24.</a> A list containing records of trains, with the distance in km, is given as:</p><pre class="code">T = [("Coastal Express", 480), ("City Local", 60), ("Hill Queen", 310),
+     ("Night Mail", 720), ("Town Shuttle", 95)]</pre><p>Write a Python program to:</p><ol><li>Create a new list <code>LongRoute</code> containing only those trains that travel 300 km or more.</li><li>Display the items of <code>LongRoute</code> one by one from the end, removing each item after displaying it. After all items are displayed, print "List Empty".</li></ol><p>Expected output:</p><pre class="out">('Night Mail', 720)
+('Hill Queen', 310)
+('Coastal Express', 480)
+List Empty</pre></div></section><section><h2 id="t5">Type 5: Calculate an average (mean)</h2><div class="q" id="q25"><p><a class="no" href="#k25" title="Go to the answer">Q25.</a> Write a Python program that takes a list of words and prints the average (mean) length of all the words in the list.</p></div><div class="q" id="q26"><p><a class="no" href="#k26" title="Go to the answer">Q26.</a> Write a Python program that reads a sentence and prints the average length of its words. For example, for <code>Practice makes a person perfect</code> the program should print 5.4.</p></div><div class="q" id="q27"><p><a class="no" href="#k27" title="Go to the answer">Q27.</a> Write a Python program that takes a list of integers and prints the average of only the even numbers. For example, for <code>[12, 7, 20, 15, 9, 4]</code> the program should print 12.0. If the list has no even numbers, print a suitable message.</p></div><div class="q" id="q28"><p><a class="no" href="#k28" title="Go to the answer">Q28.</a> A dictionary stores the names and marks of students. Write a Python program to print the class average. For example, for <code>{"Asha": 78, "Bala": 64, "Charu": 91, "Dev": 55}</code> the program should print 72.0.</p></div><div class="q" id="q29"><p><a class="no" href="#k29" title="Go to the answer">Q29.</a> Write a Python program that takes a tuple of daily temperatures and prints the mean temperature and the number of days that were warmer than the mean. For example, for <code>(31.5, 29.0, 33.5, 30.0, 36.0)</code> the mean is 32.0 and the number of days is 2.</p></div><div class="q" id="q30"><p><a class="no" href="#k30" title="Go to the answer">Q30.</a> Write a Python program that takes a list of words in lowercase and prints the average length of only those words that begin with a vowel. For example, for <code>["apple", "mango", "orange", "kiwi", "apricot"]</code> the program should print 6.0.</p></div></section><section><h2 id="t6">Type 6: Count matching items in a nested tuple</h2><div class="q" id="q31"><p><a class="no" href="#k31" title="Go to the answer">Q31.</a> Consider the tuple <code>pairs = ((2, 5), (4, 2), (9, 8), (12, 10))</code>. Write a Python program to count the number of pairs (a, b) where both a and b are even.</p></div><div class="q" id="q32"><p><a class="no" href="#k32" title="Go to the answer">Q32.</a> Consider the tuple <code>pairs = ((3, 7), (4, 9), (11, 5), (8, 6), (1, 13))</code>. Write a Python program to count the number of pairs (a, b) where both a and b are odd.</p></div><div class="q" id="q33"><p><a class="no" href="#k33" title="Go to the answer">Q33.</a> Consider the tuple <code>pairs = ((5, 9), (7, 2), (3, 3), (1, 8), (10, 4))</code>. Write a Python program to count the number of pairs (a, b) where a is less than b.</p></div><div class="q" id="q34"><p><a class="no" href="#k34" title="Go to the answer">Q34.</a> Consider the tuple <code>pairs = ((6, 8), (9, 9), (12, 5), (4, 3), (10, 7))</code>. Write a Python program to count the number of pairs (a, b) where the sum of a and b is greater than 15.</p></div><div class="q" id="q35"><p><a class="no" href="#k35" title="Go to the answer">Q35.</a> Consider the tuple <code>pairs = ((10, 5), (9, 4), (16, 8), (7, 2), (21, 3))</code>. Write a Python program to count the number of pairs (a, b) where a is divisible by b.</p></div><div class="q" id="q36"><p><a class="no" href="#k36" title="Go to the answer">Q36.</a> Consider the tuple <code>triplets = ((1, 2, 3), (4, 5, 10), (6, 7, 13), (2, 2, 4), (8, 1, 7))</code>. Write a Python program to count the number of triplets (a, b, c) where a + b is equal to c.</p></div></section><section><h2 id="t7">Type 7: Input records and update them</h2><div class="q" id="q37"><p><a class="no" href="#k37" title="Go to the answer">Q37.</a> A school administrator maintains student enrollment records in a list. Each record is stored as a list: <code>[Roll_No, Student_Name, Course, Fees]</code>. Write a Python program to:</p><ol><li>Input enrollment details for n students and append them to a list <code>enrollments</code>.</li><li>Update the Fees of all students enrolled in the "Data Science" course to 75000 and display the updated list.</li></ol></div><div class="q" id="q38"><p><a class="no" href="#k38" title="Go to the answer">Q38.</a> A librarian maintains book records in a list. Each record is stored as a list: <code>[Book_No, Title, Genre, Price]</code>. Write a Python program to:</p><ol><li>Input details of n books and append them to a list <code>library</code>.</li><li>Update the Price of all books of the "Fiction" genre to 299 and display the updated list.</li></ol></div><div class="q" id="q39"><p><a class="no" href="#k39" title="Go to the answer">Q39.</a> A company maintains employee records in a list. Each record is stored as a list: <code>[Emp_ID, Name, Department, Salary]</code>. Write a Python program to:</p><ol><li>Input details of n employees and append them to a list <code>employees</code>.</li><li>Increase the Salary of all employees in the "Accounts" department by 10% and display the updated list.</li></ol></div><div class="q" id="q40"><p><a class="no" href="#k40" title="Go to the answer">Q40.</a> A shopkeeper maintains stock records in a list. Each record is stored as a list: <code>[Item_Code, Item_Name, Category, Quantity]</code>. Write a Python program to:</p><ol><li>Input details of n items and append them to a list <code>stock</code>.</li><li>Add 50 to the Quantity of all items in the "Stationery" category and display the updated list.</li></ol></div><div class="q" id="q41"><p><a class="no" href="#k41" title="Go to the answer">Q41.</a> A sports teacher maintains player records in a list. Each record is stored as a list: <code>[Jersey_No, Player_Name, Sport, Points]</code>. Write a Python program to:</p><ol><li>Input details of n players and append them to a list <code>players</code>.</li><li>Add 10 bonus Points for all players whose Sport is "Cricket", then display the updated list and the number of records changed.</li></ol></div><div class="q" id="q42"><p><a class="no" href="#k42" title="Go to the answer">Q42.</a> A transport in-charge maintains bus pass records in a list. Each record is stored as a list: <code>[Pass_No, Student_Name, Route, Fare]</code>. Write a Python program to:</p><ol><li>Input details of n bus passes and append them to a list <code>passes</code>.</li><li>Input a route and its new fare, update the Fare of all passes on that route and display the updated list. If no pass has that route, print "Route not found".</li></ol></div></section><section><h2 id="t8">Type 8: Display lines that match a pattern</h2><div class="q" id="q43"><p><a class="no" href="#k43" title="Go to the answer">Q43.</a> Write a Python program that takes a string with several lines and displays all lines that contain a four-digit year (e.g., 1999, 2024). For example, if the string contains:</p><pre class="out">India became independent in 1947.
+The national flag has three colours.
+The Constitution came into force in 1950.
+There are 22 languages in the Eighth Schedule.</pre><p>Then the output should be:</p><pre class="out">India became independent in 1947.
+The Constitution came into force in 1950.</pre></div><div class="q" id="q44"><p><a class="no" href="#k44" title="Go to the answer">Q44.</a> Write a Python program that takes a string with several lines and displays all lines that contain at least one digit. For example, if the string contains:</p><pre class="out">The bus leaves at 7 in the morning.
+Carry your water bottle.
+Each student must pay 250 rupees.
+Wear your school uniform.</pre><p>Then the output should be:</p><pre class="out">The bus leaves at 7 in the morning.
+Each student must pay 250 rupees.</pre></div><div class="q" id="q45"><p><a class="no" href="#k45" title="Go to the answer">Q45.</a> Write a Python program that takes a string with several lines and displays all lines that contain a six-digit PIN code. For example, if the string contains:</p><pre class="out">Send the parcel to Chennai 600001.
+The order number is 4521.
+The head office is at Delhi 110001.
+Pack the parcel carefully.</pre><p>Then the output should be:</p><pre class="out">Send the parcel to Chennai 600001.
+The head office is at Delhi 110001.</pre></div><div class="q" id="q46"><p><a class="no" href="#k46" title="Go to the answer">Q46.</a> Write a Python program that takes a string with several lines and displays all lines that contain a ten-digit phone number. For example, if the string contains:</p><pre class="out">Reception: 9000000001
+Room number: 204
+Library: 9000000002
+Open on all working days</pre><p>Then the output should be:</p><pre class="out">Reception: 9000000001
+Library: 9000000002</pre></div><div class="q" id="q47"><p><a class="no" href="#k47" title="Go to the answer">Q47.</a> Write a Python program that takes a string with several lines and displays all lines that contain a two-digit number. For example, if the string contains:</p><pre class="out">Asha scored 87 in Physics.
+Bala scored 100 in Physics.
+Charu scored 9 in the quiz.
+Dev scored 64 in Physics.</pre><p>Then the output should be:</p><pre class="out">Asha scored 87 in Physics.
+Dev scored 64 in Physics.</pre></div><div class="q" id="q48"><p><a class="no" href="#k48" title="Go to the answer">Q48.</a> Write a Python program that takes a string with several lines and displays all lines that end with a question mark. For example, if the string contains:</p><pre class="out">Where is the library?
+It is on the first floor.
+When does it open?
+It opens at nine.</pre><p>Then the output should be:</p><pre class="out">Where is the library?
+When does it open?</pre></div></section><section><h2 id="t9">Type 9: Count a word in a string</h2><div class="q" id="q49"><p><a class="no" href="#k49" title="Go to the answer">Q49.</a> Write a Python program that reads a string and displays the number of times the word "Python" appears in it. For example, if the string contains:</p><blockquote>Python is easy to learn. Many schools teach Python. A Python program is short.</blockquote><p>Then the program should display 3.</p></div><div class="q" id="q50"><p><a class="no" href="#k50" title="Go to the answer">Q50.</a> Write a Python program that reads a string and displays the number of times the word "India" appears in it. For example, if the string contains:</p><blockquote>India has many rivers. The rivers of India support farming. Many people in India live near rivers.</blockquote><p>Then the program should display 3.</p></div><div class="q" id="q51"><p><a class="no" href="#k51" title="Go to the answer">Q51.</a> Write a Python program that reads a string and displays the number of times the word "the" appears in it, ignoring the case. For example, if the string contains:</p><blockquote>The sun rises in the east. The birds leave the nest early.</blockquote><p>Then the program should display 4.</p></div><div class="q" id="q52"><p><a class="no" href="#k52" title="Go to the answer">Q52.</a> Write a Python program that reads a string and displays the number of times "is" appears as a complete word. It should not count "is" inside words such as "This" or "island", and it should treat "Is" as a different word. For example, if the string contains:</p><blockquote>This is his book. It is on the island map. Is this yours?</blockquote><p>Then the program should display 2.</p></div><div class="q" id="q53"><p><a class="no" href="#k53" title="Go to the answer">Q53.</a> Write a Python program that reads a string and displays, separately, the number of times the words "he" and "she" appear in it, ignoring the case. For example, if the string contains:</p><blockquote>He said that she was late. She said that he was early. Then she left.</blockquote><p>Then the program should display:</p><pre class="out">he : 2
+she : 3</pre></div><div class="q" id="q54"><p><a class="no" href="#k54" title="Go to the answer">Q54.</a> Write a Python program that reads a string and a word from the user, and displays the number of times the word appears in the string. If the word is not present, print "Word not found". For example, if the word is "tree" and the string contains:</p><blockquote>Plant a tree today. One tree gives shade and a tree gives fruit.</blockquote><p>Then the program should display 3.</p></div></section><section><h2 id="t10">Type 10: Count characters in a string</h2><div class="q" id="q55"><p><a class="no" href="#k55" title="Go to the answer">Q55.</a> Write a Python program that counts and displays the number of digits appearing in a string. For example, if the string contains:</p><blockquote>Space exploration has unlocked incredible advancements in technology and science. Since the first moon landing in 1969, space agencies have sent probes to Mars, Jupiter and beyond. The ISS, orbiting Earth at about 400 km, serves as a hub for research. With missions planned for 2030, humanity's cosmic journey continues!</blockquote><p>Then the program should display 11.</p></div><div class="q" id="q56"><p><a class="no" href="#k56" title="Go to the answer">Q56.</a> Write a Python program that counts and displays the number of uppercase letters in a string. For example, if the string contains:</p><blockquote>The CBSE Board and NCERT work for schools across India.</blockquote><p>Then the program should display 12.</p></div><div class="q" id="q57"><p><a class="no" href="#k57" title="Go to the answer">Q57.</a> Write a Python program that counts and displays the number of vowels, uppercase and lowercase, in a string. For example, if the string contains:</p><blockquote>Every Indian river has a story to tell.</blockquote><p>Then the program should display 12.</p></div><div class="q" id="q58"><p><a class="no" href="#k58" title="Go to the answer">Q58.</a> Write a Python program that counts and displays the number of special characters in a string. Special characters are those that are not letters, digits or spaces. For example, if the string contains:</p><blockquote>Wait! Is this your pen, or is it Ravi's? Please check: it's blue.</blockquote><p>Then the program should display 7.</p></div><div class="q" id="q59"><p><a class="no" href="#k59" title="Go to the answer">Q59.</a> Write a Python program that counts and displays the number of lowercase consonants in a string. For example, if the string contains:</p><blockquote>Trees give us clean air</blockquote><p>Then the program should display 9.</p></div><div class="q" id="q60"><p><a class="no" href="#k60" title="Go to the answer">Q60.</a> Write a Python program that counts and displays the number of spaces and the number of words in a string. For example, if the string contains:</p><blockquote>Work hard, stay calm and keep learning</blockquote><p>Then the program should display:</p><pre class="out">Spaces : 6
+Words : 7</pre></div></section><section><h2 id="t11">Type 11: Display words that meet a condition</h2><div class="q" id="q61"><p><a class="no" href="#k61" title="Go to the answer">Q61.</a> Write a Python program that displays the words in which the lowercase letter 'e' appears at least twice in a string. For example, if the string contains:</p><blockquote>Space exploration has unlocked incredible advancements in technology and science. Since the first moon landing in 1969, space agencies have sent probes to Mars, Jupiter and beyond. The ISS, orbiting Earth at about 400 km, serves as a hub for research. With missions planned for 2030, humanity's cosmic journey continues!</blockquote><p>Then the program should display:</p><pre class="out">incredible advancements science. agencies serves research.</pre></div><div class="q" id="q62"><p><a class="no" href="#k62" title="Go to the answer">Q62.</a> Write a Python program that displays the words in which the lowercase letter 'a' appears at least twice in a string. For example, if the string contains:</p><blockquote>The banana and papaya salad was a favourite at the annual sports camp in Agra</blockquote><p>Then the program should display:</p><pre class="out">banana papaya salad annual</pre></div><div class="q" id="q63"><p><a class="no" href="#k63" title="Go to the answer">Q63.</a> Write a Python program that displays the words having more than 8 characters in a string. For example, if the string contains:</p><blockquote>Students should practise programming regularly to develop logical thinking</blockquote><p>Then the program should display:</p><pre class="out">programming regularly</pre></div><div class="q" id="q64"><p><a class="no" href="#k64" title="Go to the answer">Q64.</a> Write a Python program that displays the words that begin and end with the same letter, ignoring the case. Leave out one-letter words. For example, if the string contains:</p><blockquote>Anna saw a kayak and a radar during her trip to Alaska</blockquote><p>Then the program should display:</p><pre class="out">Anna kayak radar Alaska</pre></div><div class="q" id="q65"><p><a class="no" href="#k65" title="Go to the answer">Q65.</a> Write a Python program that displays the words that contain at least one digit. For example, if the string contains:</p><blockquote>Meet us in Room12 at 9am with your ID and Form16 ready</blockquote><p>Then the program should display:</p><pre class="out">Room12 9am Form16</pre></div><div class="q" id="q66"><p><a class="no" href="#k66" title="Go to the answer">Q66.</a> Write a Python program that displays the words that contain four or more vowels, counting both uppercase and lowercase. For example, if the string contains:</p><blockquote>Education creates beautiful opportunities for every young learner</blockquote><p>Then the program should display:</p><pre class="out">Education beautiful opportunities</pre></div></section><section><h2 id="t12">Type 12: Display lines that contain a word</h2><div class="q" id="q67"><p><a class="no" href="#k67" title="Go to the answer">Q67.</a> Write a Python program that displays all the lines containing the word 'vote' from a string. For example, if the string contains:</p><pre class="out">In an election many people vote to choose their representative.
+The candidate getting the maximum share of votes stands elected.
+Normally, one person has to vote once.
+The process of voting may vary with time and region.</pre><p>Then the output should be:</p><pre class="out">In an election many people vote to choose their representative.
+Normally, one person has to vote once.</pre></div><div class="q" id="q68"><p><a class="no" href="#k68" title="Go to the answer">Q68.</a> Write a Python program that displays all the lines containing the word 'water' from a string. For example, if the string contains:</p><pre class="out">Plants need water to grow.
+Waterfalls are found in hilly regions.
+We should not waste water at home.
+The watermelon is a summer fruit.</pre><p>Then the output should be:</p><pre class="out">Plants need water to grow.
+We should not waste water at home.</pre></div><div class="q" id="q69"><p><a class="no" href="#k69" title="Go to the answer">Q69.</a> Write a Python program that displays all the lines containing the word 'code' from a string, and the number of such lines. For example, if the string contains:</p><pre class="out">Write the code in a new file.
+A good coder plans before typing.
+Test your code with different inputs.
+Decoding a message takes patience.</pre><p>Then the output should be:</p><pre class="out">Write the code in a new file.
+Test your code with different inputs.
+Number of lines : 2</pre></div><div class="q" id="q70"><p><a class="no" href="#k70" title="Go to the answer">Q70.</a> Write a Python program that displays all the lines containing either the word 'bus' or the word 'train' from a string. For example, if the string contains:</p><pre class="out">Ravi goes to school by bus.
+Meena walks to school.
+Arjun takes the train to college.
+The business park is near the station.</pre><p>Then the output should be:</p><pre class="out">Ravi goes to school by bus.
+Arjun takes the train to college.</pre></div><div class="q" id="q71"><p><a class="no" href="#k71" title="Go to the answer">Q71.</a> Write a Python program that displays all the lines whose first word is 'The' from a string. For example, if the string contains:</p><pre class="out">The moon goes round the earth.
+Stars shine at night.
+Then the sky turns dark.
+The sun gives us light.</pre><p>Then the output should be:</p><pre class="out">The moon goes round the earth.
+The sun gives us light.</pre></div><div class="q" id="q72"><p><a class="no" href="#k72" title="Go to the answer">Q72.</a> Write a Python program that displays all the lines that do <strong>not</strong> contain the word 'not' from a string. For example, if the string contains:</p><pre class="out">Switch off the fan when you leave.
+Do not touch the wet paint.
+Keep the corridor clean.
+Please do not run on the stairs.</pre><p>Then the output should be:</p><pre class="out">Switch off the fan when you leave.
+Keep the corridor clean.</pre></div></section>
+<div id="key"><h2>Answer key</h2><p>These are model answers. Accept any other correct method. Outputs are for the sample data in the question or in the program shown.</p>
+<section><h3 id="a1">Type 1: Predict the output</h3><div class="q" id="k1"><p><a class="no" href="#q1" title="Go to the question">Q1.</a></p><p class="lab">Output</p><pre class="out">['#', 'l', '#', 'd', 10]</pre></div><div class="q" id="k2"><p><a class="no" href="#q2" title="Go to the question">Q2.</a></p><p class="lab">Output</p><pre class="out">['*', 'Y', 8, '*', 'H', 5, 'N']</pre></div><div class="q" id="k3"><p><a class="no" href="#q3" title="Go to the question">Q3.</a></p><p class="lab">Output</p><pre class="out">c@mP@t@R210</pre></div><div class="q" id="k4"><p><a class="no" href="#q4" title="Go to the question">Q4.</a></p><p class="lab">Output</p><pre class="out">[2, 21, 5, 39, 8]
+[21, 5, 39]
+[8, 5, 2]</pre></div><div class="q" id="k5"><p><a class="no" href="#q5" title="Go to the question">Q5.</a></p><p class="lab">Output</p><pre class="out">{3: 1, 8: 3, 5: 1, 2: 1}
+1 3</pre></div><div class="q" id="k6"><p><a class="no" href="#q6" title="Go to the question">Q6.</a></p><p class="lab">Output</p><pre class="out">@#4
+10-4</pre></div></section><section><h3 id="a2">Type 2: Find and correct the errors</h3><div class="q" id="k7"><p><a class="no" href="#q7" title="Go to the question">Q7.</a></p><pre class="code">words = ["Class Test", "Term Exams", "Pre-board Exam", "Board Exam"]
+L = len(words)
+for i in range(<u>L - 1</u>, -1, -1)<u>:</u>
+<u>    print</u>(words[i], end = " ")</pre><p>Corrections:</p><ol><li><code>L</code> changed to <code>L - 1</code>, because the last index is one less than the length (logical error)</li><li>Colon added after the <code>for</code> statement</li><li>Body of the loop indented</li><li><code>Print</code> changed to <code>print</code></li></ol><p class="lab">Output</p><pre class="out">Board Exam Pre-board Exam Term Exams Class Test</pre></div><div class="q" id="k8"><p><a class="no" href="#q8" title="Go to the question">Q8.</a></p><pre class="code">nums = [3, 8, 5, 12, 7]
+total <u>=</u> 0
+for n in nums<u>:</u>
+    if n % 2 <u>==</u> 0:
+        total <u>+=</u> n
+print("Sum of even numbers:"<u>,</u> total)</pre><p>Corrections:</p><ol><li><code>==</code> changed to <code>=</code> for assignment</li><li>Colon added after the <code>for</code> statement</li><li><code>=</code> changed to <code>==</code> for comparison</li><li><code>total = n</code> changed to <code>total += n</code> (logical error)</li><li>Comma added between the two values in <code>print</code></li></ol><p class="lab">Output</p><pre class="out">Sum of even numbers: 20</pre></div><div class="q" id="k9"><p><a class="no" href="#q9" title="Go to the question">Q9.</a></p><pre class="code">text = input("Enter a string: ")
+count = 0
+<u>for</u> ch in text:
+    if ch in <u>"aeiouAEIOU":</u>
+        count <u>+=</u> 1
+<u>print</u>("Vowels:", count)</pre><p>Corrections:</p><ol><li><code>For</code> changed to <code>for</code></li><li>Uppercase vowels added to the string (logical error)</li><li>Colon added after the <code>if</code> statement</li><li><code>=+</code> changed to <code>+=</code> (logical error)</li><li><code>Print</code> changed to <code>print</code></li></ol><p class="lab">Sample input</p><pre class="out">Open Education</pre><p class="lab">Output</p><pre class="out">Vowels: 7</pre></div><div class="q" id="k10"><p><a class="no" href="#q10" title="Go to the question">Q10.</a></p><pre class="code">n = int(input("Enter a number: ")<u>)</u>
+fact = <u>1</u>
+while n &gt; 0<u>:</u>
+    fact = fact * n
+    n = n <u>-</u> 1
+print("Factorial is", <u>fact</u>)</pre><p>Corrections:</p><ol><li>Missing closing bracket added to <code>int(input(...))</code></li><li><code>fact = 0</code> changed to <code>fact = 1</code>, because multiplying by 0 always gives 0 (logical error)</li><li>Colon added after the <code>while</code> statement</li><li><code>n + 1</code> changed to <code>n - 1</code>, so that the loop ends (logical error)</li><li><code>Fact</code> changed to <code>fact</code></li></ol><p class="lab">Sample input</p><pre class="out">5</pre><p class="lab">Output</p><pre class="out">Factorial is 120</pre></div><div class="q" id="k11"><p><a class="no" href="#q11" title="Go to the question">Q11.</a></p><pre class="code">marks = (67, 89, 45, 92, 78)
+largest = marks[0]
+for i in range(1, <u>len(marks)</u>):
+    if marks[i] <u>&gt;</u> largest<u>:</u>
+        largest = marks<u>[i]</u>
+print("Highest marks:<u>"</u>, largest)</pre><p>Corrections:</p><ol><li><code>len(marks) + 1</code> changed to <code>len(marks)</code>, to avoid an IndexError (logical error)</li><li><code>&lt;</code> changed to <code>&gt;</code> (logical error)</li><li>Colon added after the <code>if</code> statement</li><li><code>marks(i)</code> changed to <code>marks[i]</code></li><li>Closing quote changed to match the opening quote</li></ol><p class="lab">Output</p><pre class="out">Highest marks: 92</pre></div><div class="q" id="k12"><p><a class="no" href="#q12" title="Go to the question">Q12.</a></p><pre class="code">stock = {"Pen": 40, "Eraser": 15, "Scale": 25, "Marker": 8}
+for item <u>in</u> stock:
+    if stock[item] <u>&lt;</u> 20<u>:</u>
+        print(item, ":"<u>,</u> stock<u>[item]</u>)</pre><p>Corrections:</p><ol><li><code>on</code> changed to <code>in</code></li><li><code>&gt;</code> changed to <code>&lt;</code> (logical error)</li><li>Colon added after the <code>if</code> statement</li><li>Comma added after <code>":"</code> in <code>print</code></li><li><code>stock(item)</code> changed to <code>stock[item]</code></li></ol><p class="lab">Output</p><pre class="out">Eraser : 15
+Marker : 8</pre></div></section><section><h3 id="a3">Type 3: Traverse a list, display and count</h3><div class="q" id="k13"><p><a class="no" href="#q13" title="Go to the question">Q13.</a></p><pre class="code">L = [12, 5, 18, 7, 20, 3]
+count = 0
+for num in L:
+    if num % 2 == 0:
+        print(num)
+        count += 1
+print("Count :", count)</pre><p class="lab">Output</p><pre class="out">12
+18
+20
+Count : 3</pre></div><div class="q" id="k14"><p><a class="no" href="#q14" title="Go to the question">Q14.</a></p><pre class="code">L = [15, 22, 9, 40, 33, 8, 27]
+count = 0
+for num in L:
+    if num % 2 != 0:
+        print(num)
+        count += 1
+print("Count :", count)</pre><p class="lab">Output</p><pre class="out">15
+9
+33
+27
+Count : 4</pre></div><div class="q" id="k15"><p><a class="no" href="#q15" title="Go to the question">Q15.</a></p><pre class="code">N = [10, 23, 35, 42, 50, 61, 75]
+count = 0
+for num in N:
+    if num % 5 == 0 and num % 2 == 0:
+        print(num)
+        count += 1
+print("Count :", count)</pre><p class="lab">Output</p><pre class="out">10
+50
+Count : 2</pre></div><div class="q" id="k16"><p><a class="no" href="#q16" title="Go to the question">Q16.</a></p><pre class="code">T = [4, -7, 0, -12, 9, -3, 15]
+count = 0
+for num in T:
+    if num &lt; 0:
+        print(num)
+        count += 1
+print("Count :", count)</pre><p class="lab">Output</p><pre class="out">-7
+-12
+-3
+Count : 3</pre></div><div class="q" id="k17"><p><a class="no" href="#q17" title="Go to the question">Q17.</a></p><pre class="code">Marks = [78, 29, 45, 33, 12, 90, 31]
+count = 0
+for m in Marks:
+    if m &gt;= 33:
+        print(m)
+        count += 1
+print("Passed :", count)
+print("Failed :", len(Marks) - count)</pre><p class="lab">Output</p><pre class="out">78
+45
+33
+90
+Passed : 4
+Failed : 3</pre></div><div class="q" id="k18"><p><a class="no" href="#q18" title="Go to the question">Q18.</a></p><pre class="code">Names = ["Anita", "Rahul", "Esha", "Vikram", "Irfan", "Om"]
+count = 0
+for name in Names:
+    if name[0] in "AEIOUaeiou":
+        print(name)
+        count += 1
+print("Count :", count)</pre><p class="lab">Output</p><pre class="out">Anita
+Esha
+Irfan
+Om
+Count : 4</pre></div></section><section><h3 id="a4">Type 4: Filter records into a new list, then remove them</h3><div class="q" id="k19"><p><a class="no" href="#q19" title="Go to the question">Q19.</a></p><pre class="code">B = [("Machine Learning Basics", 550), ("World Geography", 450),
+     ("Wonder World", 140), ("AI Revolution", 750)]
+Books = []
+for rec in B:
+    if rec[1] &gt; 250:
+        Books.append(rec)
+
+while len(Books) &gt; 0:
+    print(Books[-1])
+    Books.pop()
+print("List Empty")</pre><p class="lab">Output</p><pre class="out">('AI Revolution', 750)
+('World Geography', 450)
+('Machine Learning Basics', 550)
+List Empty</pre></div><div class="q" id="k20"><p><a class="no" href="#q20" title="Go to the question">Q20.</a></p><pre class="code">S = [("Aarav", 82), ("Diya", 68), ("Kabir", 91), ("Meera", 75)]
+Toppers = []
+for rec in S:
+    if rec[1] &gt;= 75:
+        Toppers.append(rec)
+
+while len(Toppers) &gt; 0:
+    print(Toppers[-1])
+    Toppers.pop()
+print("No More Records")</pre><p class="lab">Output</p><pre class="out">('Meera', 75)
+('Kabir', 91)
+('Aarav', 82)
+No More Records</pre></div><div class="q" id="k21"><p><a class="no" href="#q21" title="Go to the question">Q21.</a></p><pre class="code">P = [("Notebook", 60), ("School Bag", 950), ("Geometry Box", 120),
+     ("Pen", 20), ("Eraser", 5)]
+Budget = []
+for rec in P:
+    if rec[1] &lt; 100:
+        Budget.append(rec)
+
+while len(Budget) &gt; 0:
+    print(Budget[-1])
+    Budget.pop()
+print("List Empty")</pre><p class="lab">Output</p><pre class="out">('Eraser', 5)
+('Pen', 20)
+('Notebook', 60)
+List Empty</pre></div><div class="q" id="k22"><p><a class="no" href="#q22" title="Go to the question">Q22.</a></p><pre class="code">C = [("Chennai", 38), ("Shimla", 18), ("Nagpur", 42),
+     ("Kochi", 31), ("Jaipur", 40)]
+Hot = []
+for rec in C:
+    if rec[1] &gt; 35:
+        Hot.append(rec[0])
+
+while len(Hot) &gt; 0:
+    print(Hot[-1])
+    Hot.pop()
+print("No Cities Left")</pre><p class="lab">Output</p><pre class="out">Jaipur
+Nagpur
+Chennai
+No Cities Left</pre></div><div class="q" id="k23"><p><a class="no" href="#q23" title="Go to the question">Q23.</a></p><pre class="code">E = [["Ravi", "Sales"], ["Sneha", "Accounts"], ["Imran", "Sales"],
+     ["Latha", "Design"], ["George", "Sales"]]
+Team = []
+for rec in E:
+    if rec[1] == "Sales":
+        Team.append(rec)
+
+while len(Team) &gt; 0:
+    print(Team[0])
+    Team.pop(0)
+print("Team List Empty")</pre><p class="lab">Output</p><pre class="out">['Ravi', 'Sales']
+['Imran', 'Sales']
+['George', 'Sales']
+Team List Empty</pre></div><div class="q" id="k24"><p><a class="no" href="#q24" title="Go to the question">Q24.</a></p><pre class="code">T = [("Coastal Express", 480), ("City Local", 60), ("Hill Queen", 310),
+     ("Night Mail", 720), ("Town Shuttle", 95)]
+LongRoute = []
+for rec in T:
+    if rec[1] &gt;= 300:
+        LongRoute.append(rec)
+
+while len(LongRoute) &gt; 0:
+    print(LongRoute[-1])
+    LongRoute.pop()
+print("List Empty")</pre><p class="lab">Output</p><pre class="out">('Night Mail', 720)
+('Hill Queen', 310)
+('Coastal Express', 480)
+List Empty</pre></div></section><section><h3 id="a5">Type 5: Calculate an average (mean)</h3><div class="q" id="k25"><p><a class="no" href="#q25" title="Go to the question">Q25.</a></p><pre class="code">words = ["Sun", "Planet", "Star", "Galaxy"]
+total = 0
+for w in words:
+    total += len(w)
+print("Average length :", total / len(words))</pre><p class="lab">Output</p><pre class="out">Average length : 4.75</pre></div><div class="q" id="k26"><p><a class="no" href="#q26" title="Go to the question">Q26.</a></p><pre class="code">sentence = input("Enter a sentence: ")
+words = sentence.split()
+total = 0
+for w in words:
+    total += len(w)
+print(total / len(words))</pre><p class="lab">Output</p><pre class="out">5.4</pre></div><div class="q" id="k27"><p><a class="no" href="#q27" title="Go to the question">Q27.</a></p><pre class="code">nums = [12, 7, 20, 15, 9, 4]
+total = 0
+count = 0
+for n in nums:
+    if n % 2 == 0:
+        total += n
+        count += 1
+if count &gt; 0:
+    print(total / count)
+else:
+    print("There are no even numbers in the list")</pre><p class="lab">Output</p><pre class="out">12.0</pre></div><div class="q" id="k28"><p><a class="no" href="#q28" title="Go to the question">Q28.</a></p><pre class="code">marks = {"Asha": 78, "Bala": 64, "Charu": 91, "Dev": 55}
+total = 0
+for name in marks:
+    total += marks[name]
+print(total / len(marks))</pre><p class="lab">Output</p><pre class="out">72.0</pre></div><div class="q" id="k29"><p><a class="no" href="#q29" title="Go to the question">Q29.</a></p><pre class="code">temps = (31.5, 29.0, 33.5, 30.0, 36.0)
+mean = sum(temps) / len(temps)
+days = 0
+for t in temps:
+    if t &gt; mean:
+        days += 1
+print("Mean temperature :", mean)
+print("Days warmer than the mean :", days)</pre><p class="lab">Output</p><pre class="out">Mean temperature : 32.0
+Days warmer than the mean : 2</pre></div><div class="q" id="k30"><p><a class="no" href="#q30" title="Go to the question">Q30.</a></p><pre class="code">words = ["apple", "mango", "orange", "kiwi", "apricot"]
+total = 0
+count = 0
+for w in words:
+    if w[0] in "aeiou":
+        total += len(w)
+        count += 1
+if count &gt; 0:
+    print(total / count)
+else:
+    print("No word begins with a vowel")</pre><p class="lab">Output</p><pre class="out">6.0</pre></div></section><section><h3 id="a6">Type 6: Count matching items in a nested tuple</h3><div class="q" id="k31"><p><a class="no" href="#q31" title="Go to the question">Q31.</a></p><pre class="code">pairs = ((2, 5), (4, 2), (9, 8), (12, 10))
+count = 0
+for a, b in pairs:
+    if a % 2 == 0 and b % 2 == 0:
+        count += 1
+print("Number of pairs :", count)</pre><p class="lab">Output</p><pre class="out">Number of pairs : 2</pre></div><div class="q" id="k32"><p><a class="no" href="#q32" title="Go to the question">Q32.</a></p><pre class="code">pairs = ((3, 7), (4, 9), (11, 5), (8, 6), (1, 13))
+count = 0
+for a, b in pairs:
+    if a % 2 != 0 and b % 2 != 0:
+        count += 1
+print("Number of pairs :", count)</pre><p class="lab">Output</p><pre class="out">Number of pairs : 3</pre></div><div class="q" id="k33"><p><a class="no" href="#q33" title="Go to the question">Q33.</a></p><pre class="code">pairs = ((5, 9), (7, 2), (3, 3), (1, 8), (10, 4))
+count = 0
+for a, b in pairs:
+    if a &lt; b:
+        count += 1
+print("Number of pairs :", count)</pre><p class="lab">Output</p><pre class="out">Number of pairs : 2</pre></div><div class="q" id="k34"><p><a class="no" href="#q34" title="Go to the question">Q34.</a></p><pre class="code">pairs = ((6, 8), (9, 9), (12, 5), (4, 3), (10, 7))
+count = 0
+for a, b in pairs:
+    if a + b &gt; 15:
+        count += 1
+print("Number of pairs :", count)</pre><p class="lab">Output</p><pre class="out">Number of pairs : 3</pre></div><div class="q" id="k35"><p><a class="no" href="#q35" title="Go to the question">Q35.</a></p><pre class="code">pairs = ((10, 5), (9, 4), (16, 8), (7, 2), (21, 3))
+count = 0
+for a, b in pairs:
+    if a % b == 0:
+        count += 1
+print("Number of pairs :", count)</pre><p class="lab">Output</p><pre class="out">Number of pairs : 3</pre></div><div class="q" id="k36"><p><a class="no" href="#q36" title="Go to the question">Q36.</a></p><pre class="code">triplets = ((1, 2, 3), (4, 5, 10), (6, 7, 13), (2, 2, 4), (8, 1, 7))
+count = 0
+for a, b, c in triplets:
+    if a + b == c:
+        count += 1
+print("Number of triplets :", count)</pre><p class="lab">Output</p><pre class="out">Number of triplets : 3</pre></div></section><section><h3 id="a7">Type 7: Input records and update them</h3><div class="q" id="k37"><p><a class="no" href="#q37" title="Go to the question">Q37.</a></p><pre class="code">enrollments = []
+n = int(input("Enter the number of students: "))
+for i in range(n):
+    num = input("Roll No: ")
+    name = input("Student Name: ")
+    group = input("Course: ")
+    value = int(input("Fees: "))
+    enrollments.append([num, name, group, value])
+
+for rec in enrollments:
+    if rec[2] == "Data Science":
+        rec[3] = 75000
+print(enrollments)</pre><p class="lab">Sample input</p><pre class="out">2
+1
+Asha
+Data Science
+60000
+2
+Bala
+Commerce
+40000</pre><p class="lab">Output</p><pre class="out">[['1', 'Asha', 'Data Science', 75000], ['2', 'Bala', 'Commerce', 40000]]</pre></div><div class="q" id="k38"><p><a class="no" href="#q38" title="Go to the question">Q38.</a></p><pre class="code">library = []
+n = int(input("Enter the number of books: "))
+for i in range(n):
+    num = input("Book No: ")
+    name = input("Title: ")
+    group = input("Genre: ")
+    value = int(input("Price: "))
+    library.append([num, name, group, value])
+
+for rec in library:
+    if rec[2] == "Fiction":
+        rec[3] = 299
+print(library)</pre><p class="lab">Sample input</p><pre class="out">2
+B1
+Star Voyage
+Fiction
+350
+B2
+World Atlas
+Reference
+800</pre><p class="lab">Output</p><pre class="out">[['B1', 'Star Voyage', 'Fiction', 299], ['B2', 'World Atlas', 'Reference', 800]]</pre></div><div class="q" id="k39"><p><a class="no" href="#q39" title="Go to the question">Q39.</a></p><pre class="code">employees = []
+n = int(input("Enter the number of employees: "))
+for i in range(n):
+    num = input("Emp ID: ")
+    name = input("Name: ")
+    group = input("Department: ")
+    value = int(input("Salary: "))
+    employees.append([num, name, group, value])
+
+for rec in employees:
+    if rec[2] == "Accounts":
+        rec[3] = rec[3] + rec[3] * 10 / 100
+print(employees)</pre><p class="lab">Sample input</p><pre class="out">2
+E1
+Sneha
+Accounts
+40000
+E2
+Ravi
+Sales
+35000</pre><p class="lab">Output</p><pre class="out">[['E1', 'Sneha', 'Accounts', 44000.0], ['E2', 'Ravi', 'Sales', 35000]]</pre></div><div class="q" id="k40"><p><a class="no" href="#q40" title="Go to the question">Q40.</a></p><pre class="code">stock = []
+n = int(input("Enter the number of items: "))
+for i in range(n):
+    num = input("Item Code: ")
+    name = input("Item Name: ")
+    group = input("Category: ")
+    value = int(input("Quantity: "))
+    stock.append([num, name, group, value])
+
+for rec in stock:
+    if rec[2] == "Stationery":
+        rec[3] += 50
+print(stock)</pre><p class="lab">Sample input</p><pre class="out">2
+S1
+Pencil
+Stationery
+120
+S2
+Biscuit
+Food
+75</pre><p class="lab">Output</p><pre class="out">[['S1', 'Pencil', 'Stationery', 170], ['S2', 'Biscuit', 'Food', 75]]</pre></div><div class="q" id="k41"><p><a class="no" href="#q41" title="Go to the question">Q41.</a></p><pre class="code">players = []
+n = int(input("Enter the number of players: "))
+for i in range(n):
+    num = input("Jersey No: ")
+    name = input("Player Name: ")
+    group = input("Sport: ")
+    value = int(input("Points: "))
+    players.append([num, name, group, value])
+
+changed = 0
+for rec in players:
+    if rec[2] == "Cricket":
+        rec[3] += 10
+        changed += 1
+print(players)
+print("Records changed :", changed)</pre><p class="lab">Sample input</p><pre class="out">2
+7
+Arjun
+Cricket
+45
+10
+Meena
+Football
+50</pre><p class="lab">Output</p><pre class="out">[['7', 'Arjun', 'Cricket', 55], ['10', 'Meena', 'Football', 50]]
+Records changed : 1</pre></div><div class="q" id="k42"><p><a class="no" href="#q42" title="Go to the question">Q42.</a></p><pre class="code">passes = []
+n = int(input("Enter the number of bus passes: "))
+for i in range(n):
+    num = input("Pass No: ")
+    name = input("Student Name: ")
+    group = input("Route: ")
+    value = int(input("Fare: "))
+    passes.append([num, name, group, value])
+
+route = input("Route to update: ")
+fare = int(input("New fare: "))
+found = False
+for rec in passes:
+    if rec[2] == route:
+        rec[3] = fare
+        found = True
+if found:
+    print(passes)
+else:
+    print("Route not found")</pre><p class="lab">Sample input</p><pre class="out">2
+P1
+Esha
+R5
+900
+P2
+Kabir
+R2
+700
+R5
+1200</pre><p class="lab">Output</p><pre class="out">[['P1', 'Esha', 'R5', 1200], ['P2', 'Kabir', 'R2', 700]]</pre></div></section><section><h3 id="a8">Type 8: Display lines that match a pattern</h3><div class="q" id="k43"><p><a class="no" href="#q43" title="Go to the question">Q43.</a></p><pre class="code">text = """India became independent in 1947.
+The national flag has three colours.
+The Constitution came into force in 1950.
+There are 22 languages in the Eighth Schedule."""
+for line in text.split("\n"):
+    for word in line.split():
+        w = word.strip(".,;:!?()")
+        if w.isdigit() and len(w) == 4:
+            print(line)
+            break</pre><p class="lab">Output</p><pre class="out">India became independent in 1947.
+The Constitution came into force in 1950.</pre></div><div class="q" id="k44"><p><a class="no" href="#q44" title="Go to the question">Q44.</a></p><pre class="code">text = """The bus leaves at 7 in the morning.
+Carry your water bottle.
+Each student must pay 250 rupees.
+Wear your school uniform."""
+for line in text.split("\n"):
+    for ch in line:
+        if ch.isdigit():
+            print(line)
+            break</pre><p class="lab">Output</p><pre class="out">The bus leaves at 7 in the morning.
+Each student must pay 250 rupees.</pre></div><div class="q" id="k45"><p><a class="no" href="#q45" title="Go to the question">Q45.</a></p><pre class="code">text = """Send the parcel to Chennai 600001.
+The order number is 4521.
+The head office is at Delhi 110001.
+Pack the parcel carefully."""
+for line in text.split("\n"):
+    for word in line.split():
+        w = word.strip(".,;:!?()")
+        if w.isdigit() and len(w) == 6:
+            print(line)
+            break</pre><p class="lab">Output</p><pre class="out">Send the parcel to Chennai 600001.
+The head office is at Delhi 110001.</pre></div><div class="q" id="k46"><p><a class="no" href="#q46" title="Go to the question">Q46.</a></p><pre class="code">text = """Reception: 9000000001
+Room number: 204
+Library: 9000000002
+Open on all working days"""
+for line in text.split("\n"):
+    for word in line.split():
+        w = word.strip(".,;:!?()")
+        if w.isdigit() and len(w) == 10:
+            print(line)
+            break</pre><p class="lab">Output</p><pre class="out">Reception: 9000000001
+Library: 9000000002</pre></div><div class="q" id="k47"><p><a class="no" href="#q47" title="Go to the question">Q47.</a></p><pre class="code">text = """Asha scored 87 in Physics.
+Bala scored 100 in Physics.
+Charu scored 9 in the quiz.
+Dev scored 64 in Physics."""
+for line in text.split("\n"):
+    for word in line.split():
+        w = word.strip(".,;:!?()")
+        if w.isdigit() and len(w) == 2:
+            print(line)
+            break</pre><p class="lab">Output</p><pre class="out">Asha scored 87 in Physics.
+Dev scored 64 in Physics.</pre></div><div class="q" id="k48"><p><a class="no" href="#q48" title="Go to the question">Q48.</a></p><pre class="code">text = """Where is the library?
+It is on the first floor.
+When does it open?
+It opens at nine."""
+for line in text.split("\n"):
+    if line.endswith("?"):
+        print(line)</pre><p class="lab">Output</p><pre class="out">Where is the library?
+When does it open?</pre></div></section><section><h3 id="a9">Type 9: Count a word in a string</h3><div class="q" id="k49"><p><a class="no" href="#q49" title="Go to the question">Q49.</a></p><pre class="code">text = input("Enter a string: ")
+count = 0
+for word in text.split():
+    if word.strip(".,;:!?") == "Python":
+        count += 1
+print(count)</pre><p class="lab">Output</p><pre class="out">3</pre></div><div class="q" id="k50"><p><a class="no" href="#q50" title="Go to the question">Q50.</a></p><pre class="code">text = input("Enter a string: ")
+count = 0
+for word in text.split():
+    if word.strip(".,;:!?") == "India":
+        count += 1
+print(count)</pre><p class="lab">Output</p><pre class="out">3</pre></div><div class="q" id="k51"><p><a class="no" href="#q51" title="Go to the question">Q51.</a></p><pre class="code">text = input("Enter a string: ")
+count = 0
+for word in text.lower().split():
+    if word.strip(".,;:!?") == "the":
+        count += 1
+print(count)</pre><p class="lab">Output</p><pre class="out">4</pre></div><div class="q" id="k52"><p><a class="no" href="#q52" title="Go to the question">Q52.</a></p><pre class="code">text = input("Enter a string: ")
+count = 0
+for word in text.split():
+    if word.strip(".,;:!?") == "is":
+        count += 1
+print(count)</pre><p class="lab">Output</p><pre class="out">2</pre></div><div class="q" id="k53"><p><a class="no" href="#q53" title="Go to the question">Q53.</a></p><pre class="code">text = input("Enter a string: ")
+he = 0
+she = 0
+for word in text.lower().split():
+    w = word.strip(".,;:!?")
+    if w == "he":
+        he += 1
+    elif w == "she":
+        she += 1
+print("he :", he)
+print("she :", she)</pre><p class="lab">Output</p><pre class="out">he : 2
+she : 3</pre></div><div class="q" id="k54"><p><a class="no" href="#q54" title="Go to the question">Q54.</a></p><pre class="code">text = input("Enter a string: ")
+key = input("Enter a word: ")
+count = 0
+for word in text.split():
+    if word.strip(".,;:!?") == key:
+        count += 1
+if count &gt; 0:
+    print(count)
+else:
+    print("Word not found")</pre><p class="lab">Output</p><pre class="out">3</pre></div></section><section><h3 id="a10">Type 10: Count characters in a string</h3><div class="q" id="k55"><p><a class="no" href="#q55" title="Go to the question">Q55.</a></p><pre class="code">text = input("Enter a string: ")
+count = 0
+for ch in text:
+    if ch.isdigit():
+        count += 1
+print(count)</pre><p class="lab">Output</p><pre class="out">11</pre></div><div class="q" id="k56"><p><a class="no" href="#q56" title="Go to the question">Q56.</a></p><pre class="code">text = input("Enter a string: ")
+count = 0
+for ch in text:
+    if ch.isupper():
+        count += 1
+print(count)</pre><p class="lab">Output</p><pre class="out">12</pre></div><div class="q" id="k57"><p><a class="no" href="#q57" title="Go to the question">Q57.</a></p><pre class="code">text = input("Enter a string: ")
+count = 0
+for ch in text:
+    if ch in "aeiouAEIOU":
+        count += 1
+print(count)</pre><p class="lab">Output</p><pre class="out">12</pre></div><div class="q" id="k58"><p><a class="no" href="#q58" title="Go to the question">Q58.</a></p><pre class="code">text = input("Enter a string: ")
+count = 0
+for ch in text:
+    if not ch.isalnum() and not ch.isspace():
+        count += 1
+print(count)</pre><p class="lab">Output</p><pre class="out">7</pre></div><div class="q" id="k59"><p><a class="no" href="#q59" title="Go to the question">Q59.</a></p><pre class="code">text = input("Enter a string: ")
+count = 0
+for ch in text:
+    if ch.islower() and ch not in "aeiou":
+        count += 1
+print(count)</pre><p class="lab">Output</p><pre class="out">9</pre></div><div class="q" id="k60"><p><a class="no" href="#q60" title="Go to the question">Q60.</a></p><pre class="code">text = input("Enter a string: ")
+spaces = 0
+for ch in text:
+    if ch == " ":
+        spaces += 1
+print("Spaces :", spaces)
+print("Words :", len(text.split()))</pre><p class="lab">Output</p><pre class="out">Spaces : 6
+Words : 7</pre></div></section><section><h3 id="a11">Type 11: Display words that meet a condition</h3><div class="q" id="k61"><p><a class="no" href="#q61" title="Go to the question">Q61.</a></p><pre class="code">text = input("Enter a string: ")
+for word in text.split():
+    if word.count("e") &gt;= 2:
+        print(word, end=" ")</pre><p class="lab">Output</p><pre class="out">incredible advancements science. agencies serves research.</pre></div><div class="q" id="k62"><p><a class="no" href="#q62" title="Go to the question">Q62.</a></p><pre class="code">text = input("Enter a string: ")
+for word in text.split():
+    if word.count("a") &gt;= 2:
+        print(word, end=" ")</pre><p class="lab">Output</p><pre class="out">banana papaya salad annual</pre></div><div class="q" id="k63"><p><a class="no" href="#q63" title="Go to the question">Q63.</a></p><pre class="code">text = input("Enter a string: ")
+for word in text.split():
+    if len(word) &gt; 8:
+        print(word, end=" ")</pre><p class="lab">Output</p><pre class="out">programming regularly</pre></div><div class="q" id="k64"><p><a class="no" href="#q64" title="Go to the question">Q64.</a></p><pre class="code">text = input("Enter a string: ")
+for word in text.split():
+    w = word.lower()
+    if len(w) &gt; 1 and w[0] == w[-1]:
+        print(word, end=" ")</pre><p class="lab">Output</p><pre class="out">Anna kayak radar Alaska</pre></div><div class="q" id="k65"><p><a class="no" href="#q65" title="Go to the question">Q65.</a></p><pre class="code">text = input("Enter a string: ")
+for word in text.split():
+    count = 0
+    for ch in word:
+        if ch.isdigit():
+            count += 1
+    if count &gt;= 1:
+        print(word, end=" ")</pre><p class="lab">Output</p><pre class="out">Room12 9am Form16</pre></div><div class="q" id="k66"><p><a class="no" href="#q66" title="Go to the question">Q66.</a></p><pre class="code">text = input("Enter a string: ")
+for word in text.split():
+    count = 0
+    for ch in word:
+        if ch in "aeiouAEIOU":
+            count += 1
+    if count &gt;= 4:
+        print(word, end=" ")</pre><p class="lab">Output</p><pre class="out">Education beautiful opportunities</pre></div></section><section><h3 id="a12">Type 12: Display lines that contain a word</h3><div class="q" id="k67"><p><a class="no" href="#q67" title="Go to the question">Q67.</a></p><pre class="code">text = """In an election many people vote to choose their representative.
+The candidate getting the maximum share of votes stands elected.
+Normally, one person has to vote once.
+The process of voting may vary with time and region."""
+for line in text.split("\n"):
+    for word in line.split():
+        w = word.strip(".,;:!?")
+        if w == "vote":
+            print(line)
+            break</pre><p class="lab">Output</p><pre class="out">In an election many people vote to choose their representative.
+Normally, one person has to vote once.</pre></div><div class="q" id="k68"><p><a class="no" href="#q68" title="Go to the question">Q68.</a></p><pre class="code">text = """Plants need water to grow.
+Waterfalls are found in hilly regions.
+We should not waste water at home.
+The watermelon is a summer fruit."""
+for line in text.split("\n"):
+    for word in line.split():
+        w = word.strip(".,;:!?")
+        if w == "water":
+            print(line)
+            break</pre><p class="lab">Output</p><pre class="out">Plants need water to grow.
+We should not waste water at home.</pre></div><div class="q" id="k69"><p><a class="no" href="#q69" title="Go to the question">Q69.</a></p><pre class="code">text = """Write the code in a new file.
+A good coder plans before typing.
+Test your code with different inputs.
+Decoding a message takes patience."""
+count = 0
+for line in text.split("\n"):
+    for word in line.split():
+        w = word.strip(".,;:!?")
+        if w == "code":
+            print(line)
+            count += 1
+            break
+print("Number of lines :", count)</pre><p class="lab">Output</p><pre class="out">Write the code in a new file.
+Test your code with different inputs.
+Number of lines : 2</pre></div><div class="q" id="k70"><p><a class="no" href="#q70" title="Go to the question">Q70.</a></p><pre class="code">text = """Ravi goes to school by bus.
+Meena walks to school.
+Arjun takes the train to college.
+The business park is near the station."""
+for line in text.split("\n"):
+    for word in line.split():
+        w = word.strip(".,;:!?")
+        if w == "bus" or w == "train":
+            print(line)
+            break</pre><p class="lab">Output</p><pre class="out">Ravi goes to school by bus.
+Arjun takes the train to college.</pre></div><div class="q" id="k71"><p><a class="no" href="#q71" title="Go to the question">Q71.</a></p><pre class="code">text = """The moon goes round the earth.
+Stars shine at night.
+Then the sky turns dark.
+The sun gives us light."""
+for line in text.split("\n"):
+    words = line.split()
+    if len(words) &gt; 0 and words[0] == "The":
+        print(line)</pre><p class="lab">Output</p><pre class="out">The moon goes round the earth.
+The sun gives us light.</pre></div><div class="q" id="k72"><p><a class="no" href="#q72" title="Go to the question">Q72.</a></p><pre class="code">text = """Switch off the fan when you leave.
+Do not touch the wet paint.
+Keep the corridor clean.
+Please do not run on the stairs."""
+for line in text.split("\n"):
+    found = False
+    for word in line.split():
+        if word.strip(".,;:!?") == "not":
+            found = True
+    if not found:
+        print(line)</pre><p class="lab">Output</p><pre class="out">Switch off the fan when you leave.
+Keep the corridor clean.</pre></div></section></div></main>
+<script>function pr(only){document.body.classList.toggle("nokey",only);window.print()}</script>
+</body></html>
